@@ -14,3 +14,8 @@
 * [E1-Plan de análisis de capacidad.pdf](https://github.com/soyrobert/MISW-DesarrolloNube/files/14973095/E1-Plan.de.analisis.de.capacidad.pdf)
 * [Video funcionamiento aplicación](https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/EYBln8MwcjZMmcqx6JMvMk4B3bOY5rwBcb1q7u93JKDHuA)
 * [Documentación Postman](https://documenter.getpostman.com/view/1812580/2sA3Bj7tn4)
+
+## Documentación Semana 2
+* [Video funcionamiento aplicación en nube](https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/ETPnlR4YgElLvyZb97rQCB8B5i4Mq_qSP29eTqAID7z0vA)
+* [Documentación Postman](https://documenter.getpostman.com/view/1812580/2sA3Bj7tn4)
+
