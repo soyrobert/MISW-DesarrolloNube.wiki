@@ -9,6 +9,10 @@
 | Jhon Puentes| j.puentesn@uniandes.edu.co        |
 | Robert Castro| ra.castro2@uniandes.edu.co       |
 
+## Recursos de utilidad
+
+* [comandos Google gloud consola](comandos-gcp-consola)
+
 ## Documentación Entrega 1
 * [E1- Arquitectura de la aplicación.pdf](https://github.com/soyrobert/MISW-DesarrolloNube/files/14973093/E1-.Arquitectura.de.la.aplicacion.pdf)
 * [E1-Plan de análisis de capacidad.pdf](https://github.com/soyrobert/MISW-DesarrolloNube/files/14973095/E1-Plan.de.analisis.de.capacidad.pdf)
