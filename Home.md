@@ -41,5 +41,6 @@
 * [Video funcionamiento aplicación en nube](https://uniandes-my.sharepoint.com/:v:/g/personal/da_gamez96_uniandes_edu_co/EVqS3OITkSlCoqMQbw0orT0BgiahJKeI6Rr8z3FV6HdXiA?e=lityXY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 * [Documentación Postman](https://documenter.getpostman.com/view/1812580/2sA3Bj7tn4)
 * [E5-Plan de análisis de capacidad.pdf](https://github.com/soyrobert/MISW-DesarrolloNube/files/15448744/E5-Plan.de.analisis.de.capacidad.pdf)
+* [E5- Arquitectura de la aplicación.pdf](https://github.com/soyrobert/MISW-DesarrolloNube/files/15449448/E5-.Arquitectura.de.la.aplicacion.pdf)
 
 
